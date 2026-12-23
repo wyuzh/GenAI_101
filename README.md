@@ -71,7 +71,7 @@ Requirement:
 - Click **[here](./#ChatGPT)** to view the instructions
 
 **Step 2**: Create **US Apple ID** (If you don't have one)
-- Click **[here](https://youtu.be/GAt5pcQbZkw?si=ia5CimcfB07tolK_&t=548) (start from 9:08)** to view the instructions on YouTube
+- Click **[here](https://youtu.be/11ykoHnpr7k?si=DX-QGjngTBdy3lpF)** to view the instructions on YouTube
 
 **Step 3**: Buy Apple Gift Cards...
 - By using a credit card on the Apple official website (the final PIN code will be sent to your email)
